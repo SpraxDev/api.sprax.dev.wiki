@@ -3,11 +3,24 @@ The following routes cache the Mojang API response to 'bypass' Mojang's rate lim
 
 For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_API>.
 
+|                       Content (Routes)                           |
+|:----------------------------------------------------------------:|
+| [Username → UUID](#username---uuid)                              |
+| [User → Profile](#user---profile)                                |
+| [User → Name History](#user---name-history)                      |
+| [Blocked Servers](#blocked-servers)                              |
+|                                                                  |
+|             [***Custom Routes***](#custom-routes)                |
+| [Known Blocked Servers](#known-blocked-servers)                  |
+| [Check a host (Blocked Servers)](#check-a-host-blocked-servers)  |
+
+***
+
 ## Username -> UUID
 ### GET /mojang/uuid/:username/:at?
-| Parameter | Description                                                      |
+| Parameter      | Description                                                 |
 |:--------------:|-------------------------------------------------------------|
-| :username      | The name for which you want to get the UUID            |
+| :username      | The name for which you want to get the UUID                 |
 | :at (optional) | A timestamp to retrieve the UUID at the specified timestamp |
 
 **Example Response:**
@@ -109,7 +122,7 @@ Unlike other services known to me, it is possible to get all the hosts and the e
 ```
 > https://api.sprax2013.de/mojang/blockedservers/known?listHosts=1
 
-## Check if a host is a blocked servers
+## Check a host (Blocked Servers)
 ### GET /mojang/blockedservers/check
 | Query-Parameter | Description                            |
 |:---------------:|----------------------------------------|
