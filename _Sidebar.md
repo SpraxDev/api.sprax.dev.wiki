@@ -2,7 +2,7 @@
 * [[Home|Home]]
 
 
-**Routes**
+## Routes
   * [[/ (root)|root]]
   * [[/Mojang|Mojang]]
   * [[/SkinDB|SkinDB]]
