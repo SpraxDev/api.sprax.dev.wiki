@@ -3,8 +3,6 @@
 This API is publicly hosted on [Api.Sprax2013.de](https://Api.Sprax2013.de/).
 The API uses its own cache and that of [CloudFlare](https://www.cloudflare.com/). For the best performance, you should pay attention to the expiry headers.
 
-[[/HEMS|HEMS]]
-
 ## Routes
 | Route               | Description                                                                            |
 |:-------------------:|----------------------------------------------------------------------------------------|
