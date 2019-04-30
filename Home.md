@@ -9,7 +9,7 @@ The API uses its own cache and that of [CloudFlare](https://www.cloudflare.com/)
 | [[/ (root)\|Root]]  | Things related to this API, e.g. its status                                            |
 | [[/Mojang\|Mojang]] | Like the original Mojang-API (for Minecraft) but with a cache to prevent rate limiting |
 | [[/SkinDB\|SkinDB]] | The API used for [SkinDB.net](https://SkinDB.net/)                                     |
-| [[/HEMS\|HEMS]]     | This route is for my school projects and could be poorly documented.                   |
+| [[/HEMS\|HEMS]]     | This route is for my school projects and could be poorly documented                    |
 
 ## General Information
 This API always sends and receives JSON formatted bodies, unless specified. If your request was blocked by [CloudFlare](https://www.cloudflare.com/), you're likely to get HTML instead of JSON.
