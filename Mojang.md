@@ -23,7 +23,7 @@ For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_A
 | :username      | The name for which you want to get the UUID                 |
 | :at (optional) | A timestamp to retrieve the UUID at the specified timestamp |
 
-**Example Response:**
+*Example Response:*
 ```JSON
 {
   "id": "407b28ede7bd451693d93361fecb7889",
@@ -38,7 +38,7 @@ For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_A
 |:---------:|---------------------------------------------------------------------------------------|
 | :user     | The name or UUID (with or without hyphens) for which you want to retrieve the profile |
 
-**Example Response:**
+*Example Response:*
 ```JSON
 {
   "id": "407b28ede7bd451693d93361fecb7889",
@@ -60,7 +60,7 @@ For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_A
 |:---------:|---------------------------------------------------------------------------------------|
 | :user     | The name or UUID (with or without hyphens) for which you want to retrieve the profile |
 
-**Example Response:**
+*Example Response:*
 ```JSON
 [
   {
@@ -83,7 +83,7 @@ For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_A
 
 *This route is cached for 15 minutes.*
 
-**Example Response:**
+*Example Response:*
 ```JSON
 [
   "26b07aaec4373bec32872fdb416959fa6d33a58a",
@@ -107,7 +107,7 @@ These routes are not from Mojang, but from me.
 I have a large database for collecting and hashing hosts. Thanks to this database, I can reverse engineer all hosts.
 Unlike other services known to me, it is possible to get all the hosts and the exact number of known ones.
 
-**Example Response:**
+*Example Response:*
 ```JSON
 {
   "blockedServers": 2260,
@@ -131,7 +131,7 @@ Unlike other services known to me, it is possible to get all the hosts and the e
 I have a large database for collecting and hashing hosts. Thanks to this database, I can reverse engineer all hosts.
 Unlike other services known to me, it is possible to get all the hosts and the exact number of known ones.
 
-**Example Response:**
+*Example Response:*
 ```JSON
 {
   "*.cherrybread.net": false,
