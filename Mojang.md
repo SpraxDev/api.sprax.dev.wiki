@@ -8,6 +8,8 @@ For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_A
 | [Username → UUID](#username---uuid)                              |
 | [User → Profile](#user---profile)                                |
 | [User → Name History](#user---name-history)                      |
+| [User → Skin](#user---skin)                                      |
+| [User → Skin  (File)](#user---skin-file)                         |
 | [Blocked Servers](#blocked-servers)                              |
 |                                                                  |
 |             [***Custom Routes***](#custom-routes)                |
@@ -77,6 +79,33 @@ For a more detailed explanation of the Mojang API, see <https://wiki.vg/Mojang_A
 ]
 ```
 > https://api.sprax2013.de/mojang/history/15b7285c8fcc460887c50e03a9bd8a10
+
+## User -> Skin
+### GET /mojang/skin/:user
+| Parameter | Description                                                                           |
+|:---------:|---------------------------------------------------------------------------------------|
+| :user     | The name or UUID (with or without hyphens) for which you want to retrieve the profile |
+
+*Example Response:*
+```JSON
+{
+  "url": "http://textures.minecraft.net/texture/a76e9ed560865b515a6de28ec55abaed61ed4c8ed8ba9eb952551406abd4b97",
+  "slim": true
+}
+```
+> https://api.sprax2013.de/mojang/skin/407b28ed-e7bd-4516-93d9-3361fecb7889
+
+## User -> Skin (File)
+### GET /mojang/skinfile/:user
+| Parameter | Description                                                                           |
+|:---------:|---------------------------------------------------------------------------------------|
+| :user     | The name or UUID (with or without hyphens) for which you want to retrieve the profile |
+
+*Example Response:*
+
+![Example Response for /mojang/skinfile/:user](https://api.sprax2013.de/mojang/skinfile/407b28ed-e7bd-4516-93d9-3361fecb7889)
+
+> https://api.sprax2013.de/mojang/skinfile/407b28ed-e7bd-4516-93d9-3361fecb7889
 
 ## Blocked Servers
 ### GET /mojang/blockedservers
