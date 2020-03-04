@@ -3,7 +3,5 @@
 
 
 ### Routes
-  * [[/ (root)|root]]
-  * [[/Mojang|Mojang]]
-  * [[/SkinDB|SkinDB]]
-  * [[/HEMS|HEMS]]
+  * [[/status|Status]]
+  * [[/mc|Minecraft]]
