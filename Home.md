@@ -11,6 +11,9 @@ The API uses its own cache **and** [CloudFlare](https://www.cloudflare.com/). Fo
 | | |
 | [[/status\|Status]]  | The api's status (not cached) |
 
+## User-Agent
+**Please set a custom User-Agent!** I don't want to block you for extensive use but I would love to see who or witch projects are using my API. Additionally, keep in mind that your User-Agent may be made public in the future to provide some fancy graphs and statistics.
+
 ## General Information
 This API always sends and receives JSON formatted bodies, unless specified. If your request was blocked by [CloudFlare](https://www.cloudflare.com/) (non 200 status code), you're likely to get HTML instead of JSON.
 
